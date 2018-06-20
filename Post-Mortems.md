@@ -1,0 +1,1 @@
+We practice no-fault post mortems. The goal is not to assign blame, but to understand what happened and what practices we might put in place to make our lives easier in the future.
